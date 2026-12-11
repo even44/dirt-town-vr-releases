@@ -15,6 +15,7 @@ You play with mouse and keyboard (or a gamepad/joystick) as usual; the headset i
 - The game renders at your headset's resolution, whatever your window size.
 - The menu and HUD are on a panel in VR, with a cursor dot. They also show on the monitor as usual.
 - The monitor shows the left eye.
+- Works in multiplayer, and the other players don't need the mod: it only changes what your own PC draws.
 
 ## Requirements
 
@@ -79,6 +80,8 @@ it with the game closed. F3 to F6 save their changes to it.
 | `scale` | 0.8 | World scale. Below 1, the world feels bigger |
 | `ui_width` / `ui_dist` / `ui_y` | 3.0 / 1.5 / -0.1 | Panel width, distance and height, in metres |
 | `cull` / `cull_margin` | 1 / 10 | Culling follows the head; extra degrees of margin |
+| `aim` | 1 | Spray-can aim box drawn where you aim, in the world (0 = on the panel) |
+| `names` | 1 | Name tags drawn over the other players, in the world (0 = on the panel) |
 | `render_width` / `render_height` | 2541 / 2208 | Game render size (Quest 3) |
 | `key_*` | F3 to F7 | Key bindings, as SDL key names (`F7`, `Home`, `Keypad 5`, ...) |
 
@@ -97,6 +100,12 @@ scale and HUD scale in the game's own settings menu:
 
 Text too small or too big? Change the game's UI scale and HUD scale until it feels right.
 Game too slow? Lower the game's **render scale**. Leave `dtvr.ini` alone for that.
+
+## Known issues
+
+- Name tags sit on top of everything, like in the flat game, so walls don't hide them.
+- If another player stands right in line with your own character, their tag can drop back to the
+  panel for a moment.
 
 ## Troubleshooting
 

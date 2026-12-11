@@ -119,6 +119,15 @@ with hooks added:
 
 Built from SDL (zlib license).
 
+## Other Dirt Town VR mods
+
+Two other mods do the same job in different ways. Pick whichever suits you; don't install more than one.
+
+- [Laffer/DirtTownVR](https://github.com/Laffer/DirtTownVR): Windows, with a launcher, an in-headset
+  settings menu, first person on foot, foveated rendering and SimHub output.
+- [ecke101/dirttown-vr-mod](https://github.com/ecke101/dirttown-vr-mod): Windows and Linux, with
+  VR controller support (driving, blade/bucket, menus) and its own launcher. It also supports the demo.
+
 ## Feedback
 
 Bugs and questions go in [Issues](https://github.com/even44/dirt-town-vr-releases/issues). Attach
